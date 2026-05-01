@@ -1,0 +1,86 @@
+1:  Create Animal Class and also Create Cat Class, Cat should inherit Animal. Animal should have methods like walk(),sound(). 
+By means of inheritance access the Animal methods from Cat class.
+
+package assgnnew;
+
+ class Cat {
+	
+	void walk() {
+	System.out.println("Animal is Walking");
+	}
+		void sound() {
+		System.out.println("Animal makes a Sound");
+	}
+public class Animal extends Cat 
+		{
+		    void name () {
+		        System.out.println("Cat says Meow");
+		    }
+
+	public static void main(String[] args) {
+		Cat kitty = new Cat();
+		kitty.walk();
+		kitty.sound();
+		}
+		}
+}
+
+2: Explain about Method Overloading and Method Overriding concept with example program
+
+METHOD OVERLOADING 
+    Method Overloading in Java is a feature that allows a class to have multiple methods with the same name but different parameters.
+
+package assgn1;
+
+class overload
+{
+void calculate (int a,int b) { //parameters
+	int e = a+b;
+	System.out.println("Add a & b :"+e);
+}
+void calculate (String world1,String word2) { //parameters
+	String g = world1+ word2;
+	System.out.println("Joining two Strings:"+g);
+ }
+}
+
+public class Overloadingoops {
+
+	public static void main(String[] args) {
+		overload Val = new overload();
+		Val.calculate(5,2);
+		Val.calculate(" My Son Name is "," Jeshvik S");
+}
+
+}
+
+METHOD OVERRIDING :
+    Method Overriding in Java is a feature where a subclass provides a specific implementation of a method that is already defined in its superclass.
+
+package assgn1;
+class Animal {
+    void sound() {
+        System.out.println("Animal makes sound");
+    }
+}
+
+class Cat extends Animal {
+    @Override
+    void sound() {
+        System.out.println("Cat sounds:");
+    }
+
+	 public static void main(String[] args) {
+		 Animal Cats = new Cat ();  // parent reference, child object
+		 Cats.sound();             // calls Cat’s method
+
+	}
+
+}
+
+
+
+
+
+
+
